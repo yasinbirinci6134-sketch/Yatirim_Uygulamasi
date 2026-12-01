@@ -1,1 +1,16 @@
-{"at": "2026-12-01T07:55:00Z", "code": "CCOLA", "items": [{"date": "2026-11-19", "effect": "mixed", "meaning": "Şirket işletme ihtiyacı için piyasadan kısa süreli ve ucuz faizle borç buldu; büyük ve olağan bir finansman işlemi.", "source": "hisse.net / KAP", "title": "Coca-Cola 2 milyar TL'lik borçlanma aracı satışını tamamladı", "url": "https://www.hisse.net/haber/amp/coca-cola-2-milyar-tl-lik-borclanma-araci-satisini-tamamladi-107797", "what": "Şirket 2 ay vadeli 2 milyar TL'lik kısa vadeli borç senedi (bono) sattı."}], "summary": "Son iki haftada yalnız rutin bir borçlanma bildirimi var."}
+{
+  "at": "2026-12-01T07:55:00Z",
+  "code": "CCOLA",
+  "items": [
+    {
+      "date": "2026-11-19",
+      "effect": "mixed",
+      "meaning": "Şirket işletme ihtiyacı için piyasadan kısa süreli ve ucuz faizle borç buldu; büyük ve olağan bir finansman işlemi.",
+      "source": "hisse.net / KAP",
+      "title": "Coca-Cola 2 milyar TL'lik borçlanma aracı satışını tamamladı",
+      "url": "https://www.hisse.net/haber/amp/coca-cola-2-milyar-tl-lik-borclanma-araci-satisini-tamamladi-107797",
+      "what": "Şirket 2 ay vadeli 2 milyar TL'lik kısa vadeli borç senedi (bono) sattı."
+    }
+  ],
+  "summary": "Son iki haftada yalnız rutin bir borçlanma bildirimi var."
+}
