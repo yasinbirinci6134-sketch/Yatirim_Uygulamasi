@@ -1,1 +1,25 @@
-{"at": "2026-12-02T08:20:00Z", "code": "TUPRS", "items": [{"date": "2026-11-30", "effect": "mixed", "meaning": "Hedef bugünkü fiyatın biraz üstünde; kurum hissenin piyasadan fazla kazandıracağına emin değil.", "source": "Rota Borsa", "title": "Garanti BBVA Yatırım Tüpraş hedefini 403,60 TL'ye yükseltti", "url": "https://rotaborsa.com/asels-tuprs-thyao-froto-ve-brsan-dahil-55-hisse-icin-hedef-fiyat-aciklandi/", "what": "Banka 2027 strateji raporunda hedefi yükseltti ama 'endekse paralel getiri' tavsiyesini korudu."}, {"date": "2026-11-24", "effect": "mixed", "meaning": "Ucuz ham petrol maliyeti düşürür, ancak ürün marjları da gerilerse rafineri kârı baskılanabilir.", "source": "Midas", "title": "Petrol üç ayın dibinde", "url": "https://www.getmidas.com/canli-borsa/tuprs-hisse/haber/", "what": "Ham petrol fiyatları son 3 ayın en düşük seviyesine indi."}], "summary": "Son iki haftada şirkete özgü önemli bir bildirim yok; aracı kurumlar hedeflerini yükseltmeyi sürdürüyor."}
+{
+ "at": "2026-12-02T08:20:00Z",
+ "code": "TUPRS",
+ "items": [
+  {
+   "date": "2026-11-30",
+   "effect": "mixed",
+   "meaning": "Hedef bugünkü fiyatın biraz üstünde; kurum hissenin piyasadan fazla kazandıracağına emin değil.",
+   "source": "Rota Borsa",
+   "title": "Garanti BBVA Yatırım Tüpraş hedefini 403,60 TL'ye yükseltti",
+   "url": "https://rotaborsa.com/asels-tuprs-thyao-froto-ve-brsan-dahil-55-hisse-icin-hedef-fiyat-aciklandi/",
+   "what": "Banka 2027 strateji raporunda hedefi yükseltti ama 'endekse paralel getiri' tavsiyesini korudu."
+  },
+  {
+   "date": "2026-11-24",
+   "effect": "mixed",
+   "meaning": "Ucuz ham petrol maliyeti düşürür, ancak ürün marjları da gerilerse rafineri kârı baskılanabilir.",
+   "source": "Midas",
+   "title": "Petrol üç ayın dibinde",
+   "url": "https://www.getmidas.com/canli-borsa/tuprs-hisse/haber/",
+   "what": "Ham petrol fiyatları son 3 ayın en düşük seviyesine indi."
+  }
+ ],
+ "summary": "Son iki haftada şirkete özgü önemli bir bildirim yok; aracı kurumlar hedeflerini yükseltmeyi sürdürüyor."
+}

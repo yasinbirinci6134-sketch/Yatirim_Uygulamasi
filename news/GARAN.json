@@ -1,1 +1,52 @@
-{"at": "2026-12-01T19:05:00Z", "code": "GARAN", "items": [{"date": "2026-11-27", "effect": "up", "meaning": "Şirket için olumlu bir gelişme; hisseye destek olabilir.", "source": "getmidas KAP listesi", "title": "Pay geri alımları 23-27 Kasım", "url": "https://www.getmidas.com/canli-borsa/garan-hisse/haber/", "what": "Daily buybacks: 23 Nov 2.45m @145.27, 24 Nov 3.01m @145.61, 25 Nov 3.63m @140.96, 26 Nov 1.99m @139.77, 27 Nov 3.01m @137.21 (412.7m TL)."}, {"date": "2026-11-27", "effect": "mixed", "meaning": "Etkisi sınırlı ya da karışık; tek başına fiyatı belirlemez.", "source": "getmidas KAP listesi", "title": "GSD Varlık Yönetimi'ne takipteki alacak portföy satışından vazgeçildi", "url": "https://www.getmidas.com/canli-borsa/garan-hisse/haber/", "what": "Bank decided not to proceed with sale of two NPL portfolios won by GSD in tenders of 20 and 27 Nov."}, {"date": "2026-11-24", "effect": "mixed", "meaning": "Etkisi sınırlı ya da karışık; tek başına fiyatı belirlemez.", "source": "getmidas KAP listesi", "title": "Yurt dışı tahvil ihraçları (Hollanda USD 100m, İngiltere EUR 100m)", "url": "https://www.getmidas.com/canli-borsa/garan-hisse/haber/", "what": "Two private-sector bond issues of USD 100m and EUR 100m, maturity 24 Feb 2028."}, {"date": "2026-11-18", "effect": "up", "meaning": "Şirket için olumlu bir gelişme; hisseye destek olabilir.", "source": "KAP via fintables/ekonomist", "title": "Payların geri alınmasına ilişkin bildirimler (17-18 Kasım)", "url": "https://fintables.com/borsa-haber-akisi/61ca13bb-183e-4d1b-89e6-b51676352e1c/garan-paylarin-geri-alinmasina-iliskin-bildirim", "what": "Buyback (program approved 3 Nov) continued: 17 Nov avg 149.59 TL, 18 Nov avg 148.01 TL; cumulative nominal 17.28m shares (0.41% of capital) as of 18 Nov."}, {"date": "2026-11-18", "effect": "up", "meaning": "", "source": "CNBC-e", "title": "Garanti BBVA (GARAN) KAP'a duyurdu: 319,6 milyon TL'lik hisse geri alımı", "url": "https://www.cnbce.com/borsa/garanti-bbva-garan-kapa-duyurdu-3196-milyon-tllik-hisse-geri-alimi-h42131", "what": "Banka 18 Kasım'da yaklaşık 2.16 mn lot payı ortalama 148.01 TL'den geri aldı. Alım, 3 Kasım'da başlatılan azami 11 mlr TL'lik geri alım programı kapsamında."}], "summary": "Banka kendi hisselerini neredeyse her gün geri alıyor; bu fiyatı destekler. Yurt dışından tahvil ihracıyla da borçlandı."}
+{
+ "at": "2026-12-02T18:45:00Z",
+ "code": "GARAN",
+ "items": [
+  {
+   "date": "2026-11-27",
+   "effect": "up",
+   "meaning": "Şirket için olumlu bir gelişme; hisseye destek olabilir.",
+   "source": "getmidas KAP listesi",
+   "title": "Pay geri alımları 23-27 Kasım",
+   "url": "https://www.getmidas.com/canli-borsa/garan-hisse/haber/",
+   "what": "Daily buybacks: 23 Nov 2.45m @145.27, 24 Nov 3.01m @145.61, 25 Nov 3.63m @140.96, 26 Nov 1.99m @139.77, 27 Nov 3.01m @137.21 (412.7m TL)."
+  },
+  {
+   "date": "2026-11-27",
+   "effect": "mixed",
+   "meaning": "Etkisi sınırlı ya da karışık; tek başına fiyatı belirlemez.",
+   "source": "getmidas KAP listesi",
+   "title": "GSD Varlık Yönetimi'ne takipteki alacak portföy satışından vazgeçildi",
+   "url": "https://www.getmidas.com/canli-borsa/garan-hisse/haber/",
+   "what": "Bank decided not to proceed with sale of two NPL portfolios won by GSD in tenders of 20 and 27 Nov."
+  },
+  {
+   "date": "2026-11-24",
+   "effect": "mixed",
+   "meaning": "Etkisi sınırlı ya da karışık; tek başına fiyatı belirlemez.",
+   "source": "getmidas KAP listesi",
+   "title": "Yurt dışı tahvil ihraçları (Hollanda USD 100m, İngiltere EUR 100m)",
+   "url": "https://www.getmidas.com/canli-borsa/garan-hisse/haber/",
+   "what": "Two private-sector bond issues of USD 100m and EUR 100m, maturity 24 Feb 2028."
+  },
+  {
+   "date": "2026-11-18",
+   "effect": "up",
+   "meaning": "Şirket için olumlu bir gelişme; hisseye destek olabilir.",
+   "source": "KAP via fintables/ekonomist",
+   "title": "Payların geri alınmasına ilişkin bildirimler (17-18 Kasım)",
+   "url": "https://fintables.com/borsa-haber-akisi/61ca13bb-183e-4d1b-89e6-b51676352e1c/garan-paylarin-geri-alinmasina-iliskin-bildirim",
+   "what": "Buyback (program approved 3 Nov) continued: 17 Nov avg 149.59 TL, 18 Nov avg 148.01 TL; cumulative nominal 17.28m shares (0.41% of capital) as of 18 Nov."
+  },
+  {
+   "date": "2026-11-18",
+   "effect": "up",
+   "meaning": "",
+   "source": "CNBC-e",
+   "title": "Garanti BBVA (GARAN) KAP'a duyurdu: 319,6 milyon TL'lik hisse geri alımı",
+   "url": "https://www.cnbce.com/borsa/garanti-bbva-garan-kapa-duyurdu-3196-milyon-tllik-hisse-geri-alimi-h42131",
+   "what": "Banka 18 Kasım'da yaklaşık 2.16 mn lot payı ortalama 148.01 TL'den geri aldı. Alım, 3 Kasım'da başlatılan azami 11 mlr TL'lik geri alım programı kapsamında."
+  }
+ ],
+ "summary": "Banka kendi hisselerini neredeyse her gün geri alıyor; bu fiyatı destekler. Yurt dışından tahvil ihracıyla da borçlandı."
+}
