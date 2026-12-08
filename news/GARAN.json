@@ -1,1 +1,52 @@
-{"code": "GARAN", "at": "2026-12-07T18:55:00Z", "summary": "Banka kendi paylarını geri almayı sürdürüyor ve yurt dışında borçlanma aracı sattı. Fitch, bankacılık sektörü için 2027 görünümünü nötr olarak belirledi.", "items": [{"title": "Payların Geri Alınmasına İlişkin Bildirim", "date": "2026-12-07", "source": "Midas (KAP)", "url": "https://www.getmidas.com/canli-borsa/garan-hisse/haber/", "what": "Banka 27 Kasım-7 Aralık arasında neredeyse her gün kendi payını geri aldı; örneğin 27 Kasım'da 412,7 milyon TL, 7 Aralık'ta 1,82 milyon pay (ort. 138,02 TL).", "meaning": "Şirketin kendi hissesini alması fiyatı destekler ve yönetimin hisseyi ucuz bulduğunu gösterir.", "effect": "up"}, {"title": "Garanti BBVA 4 Aralık pay geri alımı", "date": "2026-12-04", "source": "Mynet Finans", "url": "https://finans.mynet.com/borsa/haberdetay/6b12e30d02cc4f6e7349d123/", "what": "Banka 1,13 milyon payı ortalama 139,70 TL'den geri aldı. Alımlar 3 Kasım 2026'da onaylanan program kapsamında.", "meaning": "Geri alımların sürmesi hisseye talep desteği sağlar.", "effect": "up"}, {"title": "Borçlanma aracı ihracı (100 mn USD, İngiltere)", "date": "2026-12-04", "source": "Midas (KAP)", "url": "https://www.getmidas.com/canli-borsa/garan-hisse/haber/", "what": "Banka 2 ve 4 Aralık'ta İngiltere'de 100'er milyon USD nominal, Mart 2028 vadeli özel sektör tahvili ihraç etti.", "meaning": "Rutin döviz fonlamasıdır; bankanın yurt dışından borçlanabildiğini gösterir.", "effect": "mixed"}, {"title": "Fitch, Türk bankacılık sektörünün 2027 görünümünü 'nötr' olarak belirledi", "date": "2026-12-04", "source": "Foreks", "url": "https://www.foreks.com/haber/detay/6b130a2c02cc4f6e7349d372/FRKS/tr/fitch-turk-bankacilik-sektorunun-2027-yili-gorunumunu-notr-olarak-belirledi-04-12-26/", "what": "Fitch, enflasyondaki düşüş ve beklenen faiz indirimlerinin net faiz marjlarını destekleyeceğini belirterek sektör görünümünü nötr olarak açıkladı.", "meaning": "Sektör için ne çok iyi ne kötü; marjlarda iyileşme beklentisi bankalar için hafif olumlu.", "effect": "mixed"}, {"title": "Takipteki kredi portföyü satışı", "date": "2026-11-27", "source": "Endeks24 (KAP)", "url": "https://www.endeks24.com/kap/garan", "what": "Banka, takipteki (sorunlu) kredi portföylerinden bir dilimin satışını KAP'a bildirdi.", "meaning": "Sorunlu kredilerin bilançodan çıkarılması aktif kalitesini iyileştirir, ancak sorunlu kredilerin varlığını da hatırlatır.", "effect": "mixed"}]}
+{
+ "at": "2026-12-08T07:55:00Z",
+ "code": "GARAN",
+ "items": [
+  {
+   "date": "2026-12-07",
+   "effect": "up",
+   "meaning": "Şirketin kendi hissesini alması fiyatı destekler ve yönetimin hisseyi ucuz bulduğunu gösterir.",
+   "source": "Midas (KAP)",
+   "title": "Payların Geri Alınmasına İlişkin Bildirim",
+   "url": "https://www.getmidas.com/canli-borsa/garan-hisse/haber/",
+   "what": "Banka 27 Kasım-7 Aralık arasında neredeyse her gün kendi payını geri aldı; örneğin 27 Kasım'da 412,7 milyon TL, 7 Aralık'ta 1,82 milyon pay (ort. 138,02 TL)."
+  },
+  {
+   "date": "2026-12-04",
+   "effect": "up",
+   "meaning": "Geri alımların sürmesi hisseye talep desteği sağlar.",
+   "source": "Mynet Finans",
+   "title": "Garanti BBVA 4 Aralık pay geri alımı",
+   "url": "https://finans.mynet.com/borsa/haberdetay/6b12e30d02cc4f6e7349d123/",
+   "what": "Banka 1,13 milyon payı ortalama 139,70 TL'den geri aldı. Alımlar 3 Kasım 2026'da onaylanan program kapsamında."
+  },
+  {
+   "date": "2026-12-04",
+   "effect": "mixed",
+   "meaning": "Rutin döviz fonlamasıdır; bankanın yurt dışından borçlanabildiğini gösterir.",
+   "source": "Midas (KAP)",
+   "title": "Borçlanma aracı ihracı (100 mn USD, İngiltere)",
+   "url": "https://www.getmidas.com/canli-borsa/garan-hisse/haber/",
+   "what": "Banka 2 ve 4 Aralık'ta İngiltere'de 100'er milyon USD nominal, Mart 2028 vadeli özel sektör tahvili ihraç etti."
+  },
+  {
+   "date": "2026-12-04",
+   "effect": "mixed",
+   "meaning": "Sektör için ne çok iyi ne kötü; marjlarda iyileşme beklentisi bankalar için hafif olumlu.",
+   "source": "Foreks",
+   "title": "Fitch, Türk bankacılık sektörünün 2027 görünümünü 'nötr' olarak belirledi",
+   "url": "https://www.foreks.com/haber/detay/6b130a2c02cc4f6e7349d372/FRKS/tr/fitch-turk-bankacilik-sektorunun-2027-yili-gorunumunu-notr-olarak-belirledi-04-12-26/",
+   "what": "Fitch, enflasyondaki düşüş ve beklenen faiz indirimlerinin net faiz marjlarını destekleyeceğini belirterek sektör görünümünü nötr olarak açıkladı."
+  },
+  {
+   "date": "2026-11-27",
+   "effect": "mixed",
+   "meaning": "Sorunlu kredilerin bilançodan çıkarılması aktif kalitesini iyileştirir, ancak sorunlu kredilerin varlığını da hatırlatır.",
+   "source": "Endeks24 (KAP)",
+   "title": "Takipteki kredi portföyü satışı",
+   "url": "https://www.endeks24.com/kap/garan",
+   "what": "Banka, takipteki (sorunlu) kredi portföylerinden bir dilimin satışını KAP'a bildirdi."
+  }
+ ],
+ "summary": "Banka kendi paylarını geri almayı sürdürüyor ve yurt dışında borçlanma aracı sattı. Fitch, bankacılık sektörü için 2027 görünümünü nötr olarak belirledi."
+}

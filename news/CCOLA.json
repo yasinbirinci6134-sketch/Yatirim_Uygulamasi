@@ -1,1 +1,16 @@
-{"at": "2026-12-07T08:05:00Z", "code": "CCOLA", "items": [{"date": "2026-11-30", "effect": "down", "meaning": "Kurumlar marj baskısı nedeniyle daha temkinli; hedefler hâlâ fiyatın üstünde.", "source": "Rota Borsa", "title": "Yapı Kredi ve Garanti BBVA'dan CCOLA için yeni hedef fiyatlar", "url": "https://rotaborsa.com/asels-tuprs-froto-thyao-ve-pgsus-dahil-55-hisse-icin-hedef-fiyat-aciklandi/", "what": "Yapı Kredi hedefi 115 TL'ye düşürdü, Garanti BBVA 96 TL hedefle 'endekse paralel' dedi."}], "summary": "İki aracı kurum hedefini düşürdü ya da temkinli bir hedef verdi."}
+{
+ "at": "2026-12-07T08:05:00Z",
+ "code": "CCOLA",
+ "items": [
+  {
+   "date": "2026-11-30",
+   "effect": "down",
+   "meaning": "Kurumlar marj baskısı nedeniyle daha temkinli; hedefler hâlâ fiyatın üstünde.",
+   "source": "Rota Borsa",
+   "title": "Yapı Kredi ve Garanti BBVA'dan CCOLA için yeni hedef fiyatlar",
+   "url": "https://rotaborsa.com/asels-tuprs-froto-thyao-ve-pgsus-dahil-55-hisse-icin-hedef-fiyat-aciklandi/",
+   "what": "Yapı Kredi hedefi 115 TL'ye düşürdü, Garanti BBVA 96 TL hedefle 'endekse paralel' dedi."
+  }
+ ],
+ "summary": "İki aracı kurum hedefini düşürdü ya da temkinli bir hedef verdi."
+}

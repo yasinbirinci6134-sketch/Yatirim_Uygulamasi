@@ -1,1 +1,43 @@
-{"at": "2026-12-07T08:05:00Z", "code": "TUPRS", "items": [{"date": "2026-12-01", "effect": "mixed", "meaning": "Rafineri marjları hâlâ yüksek ama ay içinde bazı ürünlerde zayıflama var.", "source": "Foreks", "title": "ANALİZ- Tüpraş Ürün Karlılıklarında Karışık Görünüm / Sınırlı Olumsuz (Deniz Yatırım)", "url": "https://www.foreks.com/haber/detay/6b0e76743e59075acef6c435/FRKS/tr/analiz-tupras-urun-karliliklarinda-karisik-gorunum-sinirli-olumsuz-deniz-yatirim-01-12-26/", "what": "Kasım ayı ürün kârlılıklarında karışık görünüm; motorin marjı aylık 4,9 $ artışla 71,9 $/varil."}, {"date": "2026-12-01", "effect": "up", "meaning": "Analistler hisseye olumlu bakmaya devam ediyor; hedefler fiyatın %40+ üzerinde.", "source": "Rota Borsa / Paratic", "title": "Tüpraş için Gedik ve Deniz hedef fiyatlarını korudu (501 TL / 494 TL)", "url": "https://paratic.com/deniz-yatirimdan-tuprasa-494-tl-hedef-fiyat/", "what": "İki kurum 12 aylık hedeflerini değiştirmedi, Deniz 'al' tavsiyesini sürdürdü."}, {"date": "2026-11-30", "effect": "mixed", "meaning": "Hedef yükselse de tavsiye temkinli; diğer kurumlara göre en düşük hedeflerden.", "source": "Rota Borsa", "title": "Garanti BBVA Yatırım Tüpraş hedefini 403,60 TL'ye taşıdı", "url": "https://rotaborsa.com/tupras-tuprs-guncel-hedef-fiyatlari/", "what": "Hedef 403,60 TL, tavsiye 'endekse paralel getiri'."}], "summary": "Analistler hedeflerini korudu ya da yükseltti; ürün kârlılıklarında karışık bir görünüm var."}
+{
+ "at": "2026-12-08T07:55:00Z",
+ "code": "TUPRS",
+ "items": [
+  {
+   "title": "Oyak Yatırım Tüpraş için 255,80 TL hedefle 'endekse paralel' önerdi",
+   "date": "2026-12-08",
+   "source": "Ekofin (aracı kurum tahminleri)",
+   "url": "https://ekofin.net/sirket/detay/TUPRS/firma-tahminleri",
+   "what": "Oyak Yatırım 12 aylık hedefi 255,80 TL olarak açıkladı; bu, güncel fiyatın altında. Tacirler Yatırım ise 1 Aralık'ta 481 TL hedefle 'al' tavsiyesi vermişti.",
+   "meaning": "Analistlerin görüşü ayrışıyor; ortalama hedef fiyatın ancak biraz üzerinde.",
+   "effect": "mixed"
+  },
+  {
+   "date": "2026-12-01",
+   "effect": "mixed",
+   "meaning": "Rafineri marjları hâlâ yüksek ama ay içinde bazı ürünlerde zayıflama var.",
+   "source": "Foreks",
+   "title": "ANALİZ- Tüpraş Ürün Karlılıklarında Karışık Görünüm / Sınırlı Olumsuz (Deniz Yatırım)",
+   "url": "https://www.foreks.com/haber/detay/6b0e76743e59075acef6c435/FRKS/tr/analiz-tupras-urun-karliliklarinda-karisik-gorunum-sinirli-olumsuz-deniz-yatirim-01-12-26/",
+   "what": "Kasım ayı ürün kârlılıklarında karışık görünüm; motorin marjı aylık 4,9 $ artışla 71,9 $/varil."
+  },
+  {
+   "date": "2026-12-01",
+   "effect": "up",
+   "meaning": "Analistler hisseye olumlu bakmaya devam ediyor; hedefler fiyatın %40+ üzerinde.",
+   "source": "Rota Borsa / Paratic",
+   "title": "Tüpraş için Gedik ve Deniz hedef fiyatlarını korudu (501 TL / 494 TL)",
+   "url": "https://paratic.com/deniz-yatirimdan-tuprasa-494-tl-hedef-fiyat/",
+   "what": "İki kurum 12 aylık hedeflerini değiştirmedi, Deniz 'al' tavsiyesini sürdürdü."
+  },
+  {
+   "date": "2026-11-30",
+   "effect": "mixed",
+   "meaning": "Hedef yükselse de tavsiye temkinli; diğer kurumlara göre en düşük hedeflerden.",
+   "source": "Rota Borsa",
+   "title": "Garanti BBVA Yatırım Tüpraş hedefini 403,60 TL'ye taşıdı",
+   "url": "https://rotaborsa.com/tupras-tuprs-guncel-hedef-fiyatlari/",
+   "what": "Hedef 403,60 TL, tavsiye 'endekse paralel getiri'."
+  }
+ ],
+ "summary": "Analistlerin görüşü ayrışıyor: bir kurum hedefi fiyatın altına çekerken bazıları yüksek hedefle 'al' diyor. Ürün kârlılıklarında karışık bir görünüm var."
+}
