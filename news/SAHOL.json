@@ -3,13 +3,13 @@
  "code": "SAHOL",
  "items": [
   {
-   "title": "Sabancı Holding için yeni hedefler: 142–160 TL",
    "date": "2026-12-07",
-   "source": "Ekofin (aracı kurum tahminleri)",
-   "url": "https://ekofin.net/sirket/detay/SAHOL/firma-tahminleri",
-   "what": "Yatırım Finansman 160 TL, Oyak Yatırım 142,20 TL hedefle 'endeks üstü getiri' önerdi.",
+   "effect": "up",
    "meaning": "Hedefler fiyatın neredeyse iki katı; ancak fiyat düşüşü henüz durmadı.",
-   "effect": "up"
+   "source": "Ekofin (aracı kurum tahminleri)",
+   "title": "Sabancı Holding için yeni hedefler: 142–160 TL",
+   "url": "https://ekofin.net/sirket/detay/SAHOL/firma-tahminleri",
+   "what": "Yatırım Finansman 160 TL, Oyak Yatırım 142,20 TL hedefle 'endeks üstü getiri' önerdi."
   },
   {
    "date": "2026-11-27",

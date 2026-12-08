@@ -3,13 +3,13 @@
  "code": "KCHOL",
  "items": [
   {
-   "title": "Oyak Yatırım Koç Holding için 272,60 TL hedef açıkladı",
    "date": "2026-12-07",
-   "source": "Ekofin (aracı kurum tahminleri)",
-   "url": "https://ekofin.net/sirket/detay/KCHOL/firma-tahminleri",
-   "what": "Oyak Yatırım 7 Aralık'ta 272,60 TL hedefle 'endeks üstü getiri' önerdi; Garanti BBVA Yatırım 30 Kasım'da 318,40 TL hedef vermişti.",
+   "effect": "up",
    "meaning": "Hedefler hâlâ fiyatın çok üzerinde; holding iskontosu yüksek kalıyor.",
-   "effect": "up"
+   "source": "Ekofin (aracı kurum tahminleri)",
+   "title": "Oyak Yatırım Koç Holding için 272,60 TL hedef açıkladı",
+   "url": "https://ekofin.net/sirket/detay/KCHOL/firma-tahminleri",
+   "what": "Oyak Yatırım 7 Aralık'ta 272,60 TL hedefle 'endeks üstü getiri' önerdi; Garanti BBVA Yatırım 30 Kasım'da 318,40 TL hedef vermişti."
   },
   {
    "date": "2026-12-01",

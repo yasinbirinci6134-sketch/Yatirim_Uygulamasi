@@ -3,13 +3,13 @@
  "code": "MPARK",
  "items": [
   {
-   "title": "Oyak Yatırım MLP Sağlık için 658,42 TL hedef açıkladı",
    "date": "2026-12-08",
-   "source": "Ekofin (aracı kurum tahminleri)",
-   "url": "https://ekofin.net/sirket/detay/MPARK/firma-tahminleri",
-   "what": "Oyak Yatırım 12 aylık hedefi 658,42 TL olarak açıkladı.",
+   "effect": "up",
    "meaning": "Hedef güncel fiyatın belirgin üzerinde.",
-   "effect": "up"
+   "source": "Ekofin (aracı kurum tahminleri)",
+   "title": "Oyak Yatırım MLP Sağlık için 658,42 TL hedef açıkladı",
+   "url": "https://ekofin.net/sirket/detay/MPARK/firma-tahminleri",
+   "what": "Oyak Yatırım 12 aylık hedefi 658,42 TL olarak açıkladı."
   }
  ],
  "summary": "Yeni açıklanan analist hedefi fiyatın belirgin üzerinde; son iki haftada şirkete özgü başka önemli bir haber yok."

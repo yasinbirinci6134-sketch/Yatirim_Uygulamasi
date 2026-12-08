@@ -3,13 +3,13 @@
  "code": "BIMAS",
  "items": [
   {
-   "title": "BİM için yeni hedefler: Oyak 617 TL, Yatırım Finansman 470 TL",
    "date": "2026-12-07",
-   "source": "Ekofin (aracı kurum tahminleri)",
-   "url": "https://ekofin.net/sirket/detay/BIMAS/firma-tahminleri",
-   "what": "Oyak Yatırım 617 TL, Yatırım Finansman 470 TL hedefle 'endeks üstü getiri' tavsiyesi verdi.",
+   "effect": "up",
    "meaning": "Analistler fiyatın üzerinde değer görmeye devam ediyor.",
-   "effect": "up"
+   "source": "Ekofin (aracı kurum tahminleri)",
+   "title": "BİM için yeni hedefler: Oyak 617 TL, Yatırım Finansman 470 TL",
+   "url": "https://ekofin.net/sirket/detay/BIMAS/firma-tahminleri",
+   "what": "Oyak Yatırım 617 TL, Yatırım Finansman 470 TL hedefle 'endeks üstü getiri' tavsiyesi verdi."
   },
   {
    "date": "2026-12-01",

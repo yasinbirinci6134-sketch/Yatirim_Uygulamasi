@@ -3,13 +3,13 @@
  "code": "TOASO",
  "items": [
   {
-   "title": "Tofaş için aralıkta yeni hedef fiyatlar: 400–497 TL",
    "date": "2026-12-08",
-   "source": "Ekofin (aracı kurum tahminleri)",
-   "url": "https://ekofin.net/sirket/detay/TOASO/firma-tahminleri",
-   "what": "Oyak Yatırım 415 TL (8 Aralık), Deniz Yatırım 400 TL (3 Aralık), Gedik Yatırım 496,70 TL ve Vakıf Yatırım 406 TL (2 Aralık) hedef açıkladı.",
+   "effect": "up",
    "meaning": "Yeni hedefler fiyatın belirgin üzerinde; analistler hisseye olumlu bakmayı sürdürüyor.",
-   "effect": "up"
+   "source": "Ekofin (aracı kurum tahminleri)",
+   "title": "Tofaş için aralıkta yeni hedef fiyatlar: 400–497 TL",
+   "url": "https://ekofin.net/sirket/detay/TOASO/firma-tahminleri",
+   "what": "Oyak Yatırım 415 TL (8 Aralık), Deniz Yatırım 400 TL (3 Aralık), Gedik Yatırım 496,70 TL ve Vakıf Yatırım 406 TL (2 Aralık) hedef açıkladı."
   },
   {
    "date": "2026-12-01",
