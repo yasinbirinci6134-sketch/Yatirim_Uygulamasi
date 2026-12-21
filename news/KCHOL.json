@@ -1,1 +1,25 @@
-{"code": "KCHOL", "at": "2026-12-21T08:10:00Z", "summary": "Son iki haftanın ana haberi Güntner alımı: büyüme fırsatı getiriyor ama büyük bir ödeme de gerektiriyor. Diğer haber yönetim kurulundaki bir değişiklik.", "items": [{"title": "Koç Holding, Güntner Group'un %75'ini satın almak için anlaşma imzaladı", "date": "2026-12-07", "source": "KAP / Hogan Lovells", "url": "https://hlc.com/en/news/hogan-lovells-cadwalader-advises-koc-holding-on-its-acquisition-of-a-75-stake-in-guntner-group-gmbh-based-on-an-equity-value-of-1685-billion", "what": "Koç Holding, Almanya'daki soğutma ekipmanı üreticisi Güntner'in %75'ini almak için anlaşma imzaladı. Şirketin tamamına 1,685 milyar euro değer biçildi ve işlemin 2027'nin ilk yarısında tamamlanması bekleniyor.", "meaning": "Holding yurt dışında büyüyor, döviz geliri olan yeni bir iş ekliyor. Ancak alım için yüz milyonlarca euro ödenecek, bu yüzden kısa vadede borç ve nakit tarafı izlenmeli.", "effect": "mixed"}, {"title": "Thierry Breton bağımsız yönetim kurulu üyesi olarak atandı", "date": "2026-12-11", "source": "KAP (getmidas)", "url": "https://www.getmidas.com/canli-borsa/kchol-hisse/haber/", "what": "SPK itiraz etmeyince eski AB Komiseri Thierry Breton, Koç Holding yönetim kuruluna bağımsız üye olarak atandı.", "meaning": "Yönetim kurulunda yapılan bir değişiklik. Şirketin parasına doğrudan etkisi yok.", "effect": "mixed"}]}
+{
+  "at": "2026-12-21T08:10:00Z",
+  "code": "KCHOL",
+  "items": [
+    {
+      "date": "2026-12-07",
+      "effect": "mixed",
+      "meaning": "Holding yurt dışında büyüyor, döviz geliri olan yeni bir iş ekliyor. Ancak alım için yüz milyonlarca euro ödenecek, bu yüzden kısa vadede borç ve nakit tarafı izlenmeli.",
+      "source": "KAP / Hogan Lovells",
+      "title": "Koç Holding, Güntner Group'un %75'ini satın almak için anlaşma imzaladı",
+      "url": "https://hlc.com/en/news/hogan-lovells-cadwalader-advises-koc-holding-on-its-acquisition-of-a-75-stake-in-guntner-group-gmbh-based-on-an-equity-value-of-1685-billion",
+      "what": "Koç Holding, Almanya'daki soğutma ekipmanı üreticisi Güntner'in %75'ini almak için anlaşma imzaladı. Şirketin tamamına 1,685 milyar euro değer biçildi ve işlemin 2027'nin ilk yarısında tamamlanması bekleniyor."
+    },
+    {
+      "date": "2026-12-11",
+      "effect": "mixed",
+      "meaning": "Yönetim kurulunda yapılan bir değişiklik. Şirketin parasına doğrudan etkisi yok.",
+      "source": "KAP (getmidas)",
+      "title": "Thierry Breton bağımsız yönetim kurulu üyesi olarak atandı",
+      "url": "https://www.getmidas.com/canli-borsa/kchol-hisse/haber/",
+      "what": "SPK itiraz etmeyince eski AB Komiseri Thierry Breton, Koç Holding yönetim kuruluna bağımsız üye olarak atandı."
+    }
+  ],
+  "summary": "Son iki haftanın ana haberi Güntner alımı: büyüme fırsatı getiriyor ama büyük bir ödeme de gerektiriyor. Diğer haber yönetim kurulundaki bir değişiklik."
+}

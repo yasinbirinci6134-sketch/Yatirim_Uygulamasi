@@ -1,1 +1,43 @@
-{"at": "2026-12-18T18:55:00Z", "code": "ASELS", "items": [{"date": "2026-12-11", "effect": "up", "meaning": "Yabancı kurumdan güçlü yükseliş beklentisi, ~%76 potansiyel işaret ediyor.", "source": "hisse.net", "title": "BofA savunma devi için hedef fiyatı 625 TL'ye çıkardı", "url": "https://www.hisse.net/haber/amp/bofa-savunma-devi-icin-hedef-fiyati-625-tl-ye-cikardi-111388", "what": "Bank of America Aselsan hedef fiyatını 625 TL'ye yükseltti, 'al' tavsiyesi verdi."}, {"date": "2026-12-11", "effect": "up", "meaning": "Yönetişim kalitesi teyidi; fiyata etkisi sınırlı ama olumlu.", "source": "alomaliye.com", "title": "Aselsan'ın kurumsal yönetim notu 9,54'e yükseldi", "url": "https://www.alomaliye.com/2026/12/11/aselsanin-kurumsal-yonetim-notu-9-54e-yukseldi/", "what": "Şirket KAP'ta kurumsal yönetim notunun 9,50'den 9,54'e çıktığını duyurdu."}, {"date": "2026-12-08", "effect": "up", "meaning": "İhracat tabanının genişlemesi gelir çeşitliliğini destekliyor.", "source": "Bloomberg HT", "title": "Aselsan'ın ihracat yaptığı ülke sayısı 100'e ulaştı", "url": "https://www.bloomberght.com/aselsan-in-ihracat-yaptigi-ulke-sayisi-100-e-ulasti-3796863", "what": "Aselsan ürünlerini ihraç ettiği ülke sayısının 100'e çıktığını açıkladı."}, {"date": "2026-12-17", "effect": "up", "meaning": "Analist hedefleri mevcut fiyatın belirgin üzerinde kalmaya devam ediyor.", "source": "Rota Borsa", "title": "İntegral Yatırım Aselsan için 536 TL hedef açıkladı", "url": "https://rotaborsa.com/aselsan-asels-hisseleri-12-ay-icinde-bu-fiyati-gorebilir-10/", "what": "İntegral Yatırım ASELS için 12 aylık hedef fiyatı 536 TL olarak belirledi."}], "summary": "Analistler hedef fiyatlarını yükseltmeyi sürdürüyor. İhracat yapılan ülke sayısı artıyor."}
+{
+  "at": "2026-12-21T18:55:00Z",
+  "code": "ASELS",
+  "items": [
+    {
+      "date": "2026-12-11",
+      "effect": "up",
+      "meaning": "Yabancı kurumdan güçlü yükseliş beklentisi, ~%76 potansiyel işaret ediyor.",
+      "source": "hisse.net",
+      "title": "BofA savunma devi için hedef fiyatı 625 TL'ye çıkardı",
+      "url": "https://www.hisse.net/haber/amp/bofa-savunma-devi-icin-hedef-fiyati-625-tl-ye-cikardi-111388",
+      "what": "Bank of America Aselsan hedef fiyatını 625 TL'ye yükseltti, 'al' tavsiyesi verdi."
+    },
+    {
+      "date": "2026-12-11",
+      "effect": "up",
+      "meaning": "Yönetişim kalitesi teyidi; fiyata etkisi sınırlı ama olumlu.",
+      "source": "alomaliye.com",
+      "title": "Aselsan'ın kurumsal yönetim notu 9,54'e yükseldi",
+      "url": "https://www.alomaliye.com/2026/12/11/aselsanin-kurumsal-yonetim-notu-9-54e-yukseldi/",
+      "what": "Şirket KAP'ta kurumsal yönetim notunun 9,50'den 9,54'e çıktığını duyurdu."
+    },
+    {
+      "date": "2026-12-08",
+      "effect": "up",
+      "meaning": "İhracat tabanının genişlemesi gelir çeşitliliğini destekliyor.",
+      "source": "Bloomberg HT",
+      "title": "Aselsan'ın ihracat yaptığı ülke sayısı 100'e ulaştı",
+      "url": "https://www.bloomberght.com/aselsan-in-ihracat-yaptigi-ulke-sayisi-100-e-ulasti-3796863",
+      "what": "Aselsan ürünlerini ihraç ettiği ülke sayısının 100'e çıktığını açıkladı."
+    },
+    {
+      "date": "2026-12-17",
+      "effect": "up",
+      "meaning": "Analist hedefleri mevcut fiyatın belirgin üzerinde kalmaya devam ediyor.",
+      "source": "Rota Borsa",
+      "title": "İntegral Yatırım Aselsan için 536 TL hedef açıkladı",
+      "url": "https://rotaborsa.com/aselsan-asels-hisseleri-12-ay-icinde-bu-fiyati-gorebilir-10/",
+      "what": "İntegral Yatırım ASELS için 12 aylık hedef fiyatı 536 TL olarak belirledi."
+    }
+  ],
+  "summary": "Analistler hedef fiyatlarını yükseltmeyi sürdürüyor. İhracat yapılan ülke sayısı artıyor."
+}

@@ -1,1 +1,43 @@
-{"at": "2026-12-18T18:55:00Z", "code": "GARAN", "items": [{"date": "2026-12-14", "effect": "up", "meaning": "Garanti sektör içinde tercih edilen banka olarak öne çıkıyor.", "source": "Rota Borsa", "title": "Morgan Stanley ISCTR, YKBNK, AKBNK ve GARAN hisseleri için yeni hedef fiyatını açıkladı", "url": "https://rotaborsa.com/morgan-stanley-isctr-ykbnk-akbnk-ve-garan-hisseleri-icin-yeni-hedef-fiyatini-acikladi/", "what": "Morgan Stanley GARAN hedefini 176 TL'den 184,50 TL'ye yükseltirken diğer üç bankanın hedeflerini düşürdü."}, {"date": "2026-12-09", "effect": "up", "meaning": "Yurt dışı fonlamaya erişim sürüyor; maliyet SOFR+1,25–1,75 seviyesinde.", "source": "Bloomberg HT", "title": "Garanti BBVA sendikasyon kredisi sağladı", "url": "https://www.bloomberght.com/garanti-bbva-sendikasyon-kredisi-sagladi-3797166", "what": "Banka 14 ülkeden 32 kurumdan 178 mn $ ve 110,5 mn € tutarında, 367 gün ve 2 yıl vadeli sürdürülebilirlik temalı sendikasyon kredisi aldı."}, {"date": "2026-12-14", "effect": "mixed", "meaning": "Takipteki kredi portföyü satışı planlandığı gibi gerçekleşmedi; etkisi sınırlı.", "source": "KAP / Endeks24", "title": "Tahsili Gecikmiş Alacak Portföy Alımı İhale İptali Hk.", "url": "https://www.endeks24.com/kap/garan", "what": "Garanti, takipteki alacak portföyü alım ihalesinin iptal edildiğini KAP'a bildirdi."}, {"date": "2026-12-11", "effect": "up", "meaning": "Geri alımlar fiyatı destekleyen ve hissedara değer aktaran bir unsur.", "source": "Fintables / KAP", "title": "Garanti BBVA (GARAN) KAP'a duyurdu: hisse geri alımı", "url": "https://fintables.com/borsa-haber-akisi/bb727259-160f-4963-a7d1-4dc0fd4e4dc2/garan-paylarin-geri-alinmasina-iliskin-bildirim", "what": "Banka 11 mlr TL'lik program kapsamında Aralık'ta da 134,60–139,50 TL aralığından pay geri almaya devam etti."}], "summary": "Bir yabancı banka hedef fiyatını yükseltti ve banka kendi hisselerini geri almayı sürdürüyor. Yurt dışından uygun maliyetli kredi de sağladı."}
+{
+  "at": "2026-12-21T18:55:00Z",
+  "code": "GARAN",
+  "items": [
+    {
+      "date": "2026-12-14",
+      "effect": "up",
+      "meaning": "Garanti sektör içinde tercih edilen banka olarak öne çıkıyor.",
+      "source": "Rota Borsa",
+      "title": "Morgan Stanley ISCTR, YKBNK, AKBNK ve GARAN hisseleri için yeni hedef fiyatını açıkladı",
+      "url": "https://rotaborsa.com/morgan-stanley-isctr-ykbnk-akbnk-ve-garan-hisseleri-icin-yeni-hedef-fiyatini-acikladi/",
+      "what": "Morgan Stanley GARAN hedefini 176 TL'den 184,50 TL'ye yükseltirken diğer üç bankanın hedeflerini düşürdü."
+    },
+    {
+      "date": "2026-12-09",
+      "effect": "up",
+      "meaning": "Yurt dışı fonlamaya erişim sürüyor; maliyet SOFR+1,25–1,75 seviyesinde.",
+      "source": "Bloomberg HT",
+      "title": "Garanti BBVA sendikasyon kredisi sağladı",
+      "url": "https://www.bloomberght.com/garanti-bbva-sendikasyon-kredisi-sagladi-3797166",
+      "what": "Banka 14 ülkeden 32 kurumdan 178 mn $ ve 110,5 mn € tutarında, 367 gün ve 2 yıl vadeli sürdürülebilirlik temalı sendikasyon kredisi aldı."
+    },
+    {
+      "date": "2026-12-14",
+      "effect": "mixed",
+      "meaning": "Takipteki kredi portföyü satışı planlandığı gibi gerçekleşmedi; etkisi sınırlı.",
+      "source": "KAP / Endeks24",
+      "title": "Tahsili Gecikmiş Alacak Portföy Alımı İhale İptali Hk.",
+      "url": "https://www.endeks24.com/kap/garan",
+      "what": "Garanti, takipteki alacak portföyü alım ihalesinin iptal edildiğini KAP'a bildirdi."
+    },
+    {
+      "date": "2026-12-11",
+      "effect": "up",
+      "meaning": "Geri alımlar fiyatı destekleyen ve hissedara değer aktaran bir unsur.",
+      "source": "Fintables / KAP",
+      "title": "Garanti BBVA (GARAN) KAP'a duyurdu: hisse geri alımı",
+      "url": "https://fintables.com/borsa-haber-akisi/bb727259-160f-4963-a7d1-4dc0fd4e4dc2/garan-paylarin-geri-alinmasina-iliskin-bildirim",
+      "what": "Banka 11 mlr TL'lik program kapsamında Aralık'ta da 134,60–139,50 TL aralığından pay geri almaya devam etti."
+    }
+  ],
+  "summary": "Bir yabancı banka hedef fiyatını yükseltti ve banka kendi hisselerini geri almayı sürdürüyor. Yurt dışından uygun maliyetli kredi de sağladı."
+}

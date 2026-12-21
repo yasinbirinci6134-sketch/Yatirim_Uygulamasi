@@ -1,1 +1,25 @@
-{"code": "CCOLA", "at": "2026-12-21T08:10:00Z", "summary": "Son iki haftada şirketten önemli bir KAP haberi yok; JPMorgan hedef fiyatı 137 TL'ye yükseltti. Hisse zayıf piyasada görece güçlü kaldı.", "items": [{"title": "ABD'li banka iki içecek devi hisseleri için fiyat verdi", "date": "2026-12-10", "source": "hisse.net", "url": "https://www.hisse.net/haber/abd-li-banka-iki-icecek-devi-hisseleri-icin-fiyat-verdi-111262", "what": "JPMorgan, Coca-Cola İçecek için hedef fiyatını 101 TL'den 137 TL'ye yükseltti ve 'endeks üstü getiri' tavsiyesi verdi. Rapor tarihindeki fiyat 78,60 TL idi.", "meaning": "Büyük bir yatırım bankası hissenin mevcut fiyatın çok üzerinde değer taşıdığını düşünüyor; bu olumlu bir sinyal.", "effect": "up"}, {"title": "CCOLA: Son bir ayda yükselen sekiz BIST 100 hissesinden biri (analist notu)", "date": "2026-12-08", "source": "Midas", "url": "https://www.getmidas.com/canli-borsa/ccola-hisse/haber/", "what": "Midas analist notunda, son bir ayda BIST 100'de yalnızca sekiz hisse yükselirken Coca-Cola İçecek'in nasıl ayrıştığı ele alındı.", "meaning": "Hisse zayıf piyasada görece dayanıklı kaldı; ancak bu bir şirket haberi değil, performans değerlendirmesi.", "effect": "up"}]}
+{
+  "at": "2026-12-21T08:10:00Z",
+  "code": "CCOLA",
+  "items": [
+    {
+      "date": "2026-12-10",
+      "effect": "up",
+      "meaning": "Büyük bir yatırım bankası hissenin mevcut fiyatın çok üzerinde değer taşıdığını düşünüyor; bu olumlu bir sinyal.",
+      "source": "hisse.net",
+      "title": "ABD'li banka iki içecek devi hisseleri için fiyat verdi",
+      "url": "https://www.hisse.net/haber/abd-li-banka-iki-icecek-devi-hisseleri-icin-fiyat-verdi-111262",
+      "what": "JPMorgan, Coca-Cola İçecek için hedef fiyatını 101 TL'den 137 TL'ye yükseltti ve 'endeks üstü getiri' tavsiyesi verdi. Rapor tarihindeki fiyat 78,60 TL idi."
+    },
+    {
+      "date": "2026-12-08",
+      "effect": "up",
+      "meaning": "Hisse zayıf piyasada görece dayanıklı kaldı; ancak bu bir şirket haberi değil, performans değerlendirmesi.",
+      "source": "Midas",
+      "title": "CCOLA: Son bir ayda yükselen sekiz BIST 100 hissesinden biri (analist notu)",
+      "url": "https://www.getmidas.com/canli-borsa/ccola-hisse/haber/",
+      "what": "Midas analist notunda, son bir ayda BIST 100'de yalnızca sekiz hisse yükselirken Coca-Cola İçecek'in nasıl ayrıştığı ele alındı."
+    }
+  ],
+  "summary": "Son iki haftada şirketten önemli bir KAP haberi yok; JPMorgan hedef fiyatı 137 TL'ye yükseltti. Hisse zayıf piyasada görece güçlü kaldı."
+}

@@ -1,1 +1,43 @@
-{"code": "BIMAS", "at": "2026-12-21T08:10:00Z", "summary": "BİM son temettü taksitini ödedi; İş Yatırım hedefini 594,60 TL'ye çıkarırken Vakıf Yatırım 540 TL'ye hafif düşürdü. Yeni bir şirket kaynaklı önemli KAP gelişmesi yok.", "items": [{"title": "MGROS, SOKM, BIMAS: Perakende devleri için fiyat verildi", "date": "2026-12-15", "source": "hisse.net", "url": "https://www.hisse.net/haber/amp/mgros-sokm-bimas-perakende-devleri-icin-fiyat-verildi-111898", "what": "İş Yatırım, BİM için hedef fiyatını 492,40 TL'den 594,60 TL'ye yükseltti ve 'Al' tavsiyesini korudu. Kurumun raporunda hedefi artırılan tek perakende hissesi BİM oldu.", "meaning": "Önde gelen bir aracı kurum BİM'i rakiplerinden daha olumlu görüyor; bu hisseye olan güveni destekler.", "effect": "up"}, {"title": "Vakıf Yatırım, BIMAS hedef fiyatını güncelledi", "date": "2026-12-17", "source": "Borsatek", "url": "https://www.borsatek.com/vakif-yatirim-bim-bimas-hedef-fiyatini-acikladi/", "what": "Vakıf Yatırım 16 Aralık raporunda BİM hedef fiyatını 552 TL'den 540 TL'ye indirdi, 'Endeksin üzerinde getiri' tavsiyesini korudu.", "meaning": "Hedef biraz düşse de kurum hâlâ hissenin piyasadan iyi performans göstermesini bekliyor; etkisi sınırlı.", "effect": "down"}, {"title": "Perakende devinden 3 milyar TL'lik ödeme: Salı günü son gün", "date": "2026-12-16", "source": "hisse.net", "url": "https://www.hisse.net/haber/amp/perakende-devinden-3-milyar-tl-lik-odeme-sali-gunu-son-gun-111628", "what": "BİM, 2025 kârından temettünün son taksiti olarak hisse başına brüt 2,50 TL ödüyor; hisse 16 Aralık'ta temettü düşülmüş fiyattan (baz 393,25 TL) işlem gördü, ödeme 18 Aralık'ta.", "meaning": "Hissedarlar nakit kazanç elde etti; önceden bilinen bir ödeme olduğu için hisse fiyatına etkisi nötr.", "effect": "mixed"}, {"title": "BIMAS hedef fiyatlar yüzde 40'ı aşan getiri potansiyeli", "date": "2026-12-17", "source": "hisse.net", "url": "https://www.hisse.net/haber/bimas-hedef-fiyatlar-yuzde-40-i-asan-getiri-potansiyeli-112372", "what": "Derlemeye göre aracı kurumların BİM için ortalama hedefi 554-565 TL bandında, 393,75 TL fiyata göre %40'ın üzerinde potansiyel gösteriyor.", "meaning": "Analistlerin çoğu hisseyi ucuz buluyor; ancak bu hedefler garanti değildir.", "effect": "up"}]}
+{
+  "at": "2026-12-21T08:10:00Z",
+  "code": "BIMAS",
+  "items": [
+    {
+      "date": "2026-12-15",
+      "effect": "up",
+      "meaning": "Önde gelen bir aracı kurum BİM'i rakiplerinden daha olumlu görüyor; bu hisseye olan güveni destekler.",
+      "source": "hisse.net",
+      "title": "MGROS, SOKM, BIMAS: Perakende devleri için fiyat verildi",
+      "url": "https://www.hisse.net/haber/amp/mgros-sokm-bimas-perakende-devleri-icin-fiyat-verildi-111898",
+      "what": "İş Yatırım, BİM için hedef fiyatını 492,40 TL'den 594,60 TL'ye yükseltti ve 'Al' tavsiyesini korudu. Kurumun raporunda hedefi artırılan tek perakende hissesi BİM oldu."
+    },
+    {
+      "date": "2026-12-17",
+      "effect": "down",
+      "meaning": "Hedef biraz düşse de kurum hâlâ hissenin piyasadan iyi performans göstermesini bekliyor; etkisi sınırlı.",
+      "source": "Borsatek",
+      "title": "Vakıf Yatırım, BIMAS hedef fiyatını güncelledi",
+      "url": "https://www.borsatek.com/vakif-yatirim-bim-bimas-hedef-fiyatini-acikladi/",
+      "what": "Vakıf Yatırım 16 Aralık raporunda BİM hedef fiyatını 552 TL'den 540 TL'ye indirdi, 'Endeksin üzerinde getiri' tavsiyesini korudu."
+    },
+    {
+      "date": "2026-12-16",
+      "effect": "mixed",
+      "meaning": "Hissedarlar nakit kazanç elde etti; önceden bilinen bir ödeme olduğu için hisse fiyatına etkisi nötr.",
+      "source": "hisse.net",
+      "title": "Perakende devinden 3 milyar TL'lik ödeme: Salı günü son gün",
+      "url": "https://www.hisse.net/haber/amp/perakende-devinden-3-milyar-tl-lik-odeme-sali-gunu-son-gun-111628",
+      "what": "BİM, 2025 kârından temettünün son taksiti olarak hisse başına brüt 2,50 TL ödüyor; hisse 16 Aralık'ta temettü düşülmüş fiyattan (baz 393,25 TL) işlem gördü, ödeme 18 Aralık'ta."
+    },
+    {
+      "date": "2026-12-17",
+      "effect": "up",
+      "meaning": "Analistlerin çoğu hisseyi ucuz buluyor; ancak bu hedefler garanti değildir.",
+      "source": "hisse.net",
+      "title": "BIMAS hedef fiyatlar yüzde 40'ı aşan getiri potansiyeli",
+      "url": "https://www.hisse.net/haber/bimas-hedef-fiyatlar-yuzde-40-i-asan-getiri-potansiyeli-112372",
+      "what": "Derlemeye göre aracı kurumların BİM için ortalama hedefi 554-565 TL bandında, 393,75 TL fiyata göre %40'ın üzerinde potansiyel gösteriyor."
+    }
+  ],
+  "summary": "BİM son temettü taksitini ödedi; İş Yatırım hedefini 594,60 TL'ye çıkarırken Vakıf Yatırım 540 TL'ye hafif düşürdü. Yeni bir şirket kaynaklı önemli KAP gelişmesi yok."
+}

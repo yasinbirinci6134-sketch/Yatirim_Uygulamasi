@@ -1,1 +1,25 @@
-{"at": "2026-12-18T18:55:00Z", "code": "SAHOL", "items": [{"date": "2026-12-08", "effect": "down", "meaning": "Bu paylar ileride piyasaya satılabilir; potansiyel arz baskısı olarak algılanabilir ama satış kararı açıklanmadı.", "source": "hisse.net", "title": "SAHOL hisselerinde 9 milyon lotluk dönüşüm", "url": "https://www.hisse.net/haber/amp/sahol-hisselerinde-9-milyon-lotluk-donusum-110848", "what": "Ömer Sabancı, sahip olduğu borsada işlem görmeyen 9 milyon lot SAHOL payını borsada satılabilir hale getirmek için MKK'ya başvurdu."}, {"date": "2026-12-17", "effect": "mixed", "meaning": "Yabancı kurumların pozisyonları %3 eşiği civarında gidip geliyor; yön net değil.", "source": "Midas KAP bildirimleri", "title": "SAHOL KAP: Bank of America / Merrill Lynch pay alım-satım bildirimleri", "url": "https://www.getmidas.com/canli-borsa/sahol-hisse/haber/", "what": "BofA 15 Aralık'ta 2,24 mn pay alıp dolaylı payını %3,036'ya çıkardı, 17 Aralık'ta 1,08 mn pay satıp %2,984'e indirdi; 9 Aralık'ta da 2,93 mn pay satmıştı."}], "summary": "Büyük ortaklardan birinin payını satılabilir hale getirmesi olası bir satış baskısı anlamına geliyor. Yabancı bankalar pay alıp satıyor."}
+{
+  "at": "2026-12-21T18:55:00Z",
+  "code": "SAHOL",
+  "items": [
+    {
+      "date": "2026-12-08",
+      "effect": "down",
+      "meaning": "Bu paylar ileride piyasaya satılabilir; potansiyel arz baskısı olarak algılanabilir ama satış kararı açıklanmadı.",
+      "source": "hisse.net",
+      "title": "SAHOL hisselerinde 9 milyon lotluk dönüşüm",
+      "url": "https://www.hisse.net/haber/amp/sahol-hisselerinde-9-milyon-lotluk-donusum-110848",
+      "what": "Ömer Sabancı, sahip olduğu borsada işlem görmeyen 9 milyon lot SAHOL payını borsada satılabilir hale getirmek için MKK'ya başvurdu."
+    },
+    {
+      "date": "2026-12-17",
+      "effect": "mixed",
+      "meaning": "Yabancı kurumların pozisyonları %3 eşiği civarında gidip geliyor; yön net değil.",
+      "source": "Midas KAP bildirimleri",
+      "title": "SAHOL KAP: Bank of America / Merrill Lynch pay alım-satım bildirimleri",
+      "url": "https://www.getmidas.com/canli-borsa/sahol-hisse/haber/",
+      "what": "BofA 15 Aralık'ta 2,24 mn pay alıp dolaylı payını %3,036'ya çıkardı, 17 Aralık'ta 1,08 mn pay satıp %2,984'e indirdi; 9 Aralık'ta da 2,93 mn pay satmıştı."
+    }
+  ],
+  "summary": "Büyük ortaklardan birinin payını satılabilir hale getirmesi olası bir satış baskısı anlamına geliyor. Yabancı bankalar pay alıp satıyor."
+}
